@@ -1,0 +1,215 @@
+/**
+ * PKM CORPORATIONS — Centralized Brand & Semantic Colour Tokens
+ *
+ * All components MUST reference semantic tokens (Tailwind utilities mapped
+ * via @theme inline in app/globals.css or CSS custom properties below).
+ * Never scatter raw hex values inside UI components.
+ */
+
+:root {
+  /* -------------------------------------------------------------------------
+   * 1. Official PKM Brand Primitives (Immutable Palette)
+   * ------------------------------------------------------------------------- */
+  --pkm-midnight-navy: #101c32;
+  --pkm-deep-navy: #071426;
+  --pkm-deep-slate: #18243a;
+  --pkm-royal-blue: #246bfd;
+  --pkm-royal-blue-hover: #1b59d9;
+  --pkm-metallic-gold: #d7ad63;
+  --pkm-bright-gold: #f4c76b;
+  --pkm-antique-gold: #8c6218;
+  --pkm-silver: #c6ced9;
+  --pkm-white: #ffffff;
+  --pkm-surface-light: #f5f7fb;
+  --pkm-slate-muted-light: #526078;
+  --pkm-border-light: #e2e8f0;
+
+  /* -------------------------------------------------------------------------
+   * 2. Five Division Secondary Accents (Phase 3 Spec; Navy & Gold Dominant)
+   * ------------------------------------------------------------------------- */
+  --division-tech-base: #0284c7;
+  --division-events-base: #d7ad63;
+  --division-catering-base: #ea580c;
+  --division-realty-base: #10b981;
+  --division-fashion-base: #e11d48;
+
+  /* Light Mode Semantic Defaults (Accessible >= 4.5:1 where used for text) */
+  color-scheme: light dark;
+
+  --background: #ffffff;
+  --background-secondary: #f5f7fb;
+  --foreground: #101c32;
+
+  --card: #ffffff;
+  --card-foreground: #101c32;
+  --card-elevated: #f8fafd;
+
+  --popover: #ffffff;
+  --popover-foreground: #101c32;
+
+  --primary: #246bfd;
+  --primary-hover: #1b59d9;
+  --primary-foreground: #ffffff;
+
+  --secondary: #eef2f8;
+  --secondary-foreground: #101c32;
+
+  --muted: #f1f5f9;
+  --muted-foreground: #526078;
+
+  --accent: #e8effd;
+  --accent-foreground: #101c32;
+
+  /* Accessible antique/metallic gold variation for light backgrounds */
+  --gold: #9a6d20;
+  --gold-bright: #c29238;
+  --gold-soft: rgba(154, 109, 32, 0.12);
+  --gold-foreground: #7a5416;
+
+  --silver: #526078;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --input: #d5dde9;
+  --ring: #246bfd;
+
+  /* Status tokens (Light mode) */
+  --success: #0f766e;
+  --success-soft: rgba(15, 118, 110, 0.1);
+  --success-foreground: #0f5f59;
+
+  --warning: #b45309;
+  --warning-soft: rgba(180, 83, 9, 0.11);
+  --warning-foreground: #92400e;
+
+  --error: #be123c;
+  --error-soft: rgba(190, 18, 60, 0.1);
+  --error-foreground: #9f1239;
+
+  --info: #1d4ed8;
+  --info-soft: rgba(29, 78, 216, 0.1);
+  --info-foreground: #1e40af;
+
+  /* Division tokens (Light mode — Phase 3 Spec) */
+  --division-tech: #0284c7;
+  --division-tech-soft: rgba(2, 132, 199, 0.1);
+  --division-tech-text: #0369a1;
+
+  --division-events: #b4842d;
+  --division-events-soft: rgba(215, 173, 99, 0.16);
+  --division-events-text: #7a5416;
+
+  --division-catering: #c2410c;
+  --division-catering-soft: rgba(234, 88, 12, 0.1);
+  --division-catering-text: #9a3412;
+
+  --division-realty: #047857;
+  --division-realty-soft: rgba(16, 185, 129, 0.11);
+  --division-realty-text: #065f46;
+
+  --division-fashion: #be123c;
+  --division-fashion-soft: rgba(225, 29, 72, 0.09);
+  --division-fashion-text: #9f1239;
+
+  /* Subtle elevation shadows */
+  --shadow-subtle: 0 1px 2px rgba(16, 28, 50, 0.06), 0 4px 12px rgba(16, 28, 50, 0.04);
+  --shadow-card: 0 8px 24px -10px rgba(16, 28, 50, 0.12);
+  --shadow-elevated: 0 18px 44px -16px rgba(16, 28, 50, 0.18);
+  --shadow-gold-glow: 0 0 0 1px rgba(154, 109, 32, 0.25), 0 12px 30px -12px rgba(154, 109, 32, 0.2);
+
+  /* Scrollbar tokens */
+  --scrollbar-track: #eef2f8;
+  --scrollbar-thumb: #8fa0b8;
+}
+
+/* Dark Mode — Official Midnight Navy & Metallic Gold Identity */
+.dark {
+  color-scheme: dark;
+
+  --background: #071426;
+  --background-secondary: #101c32;
+  --foreground: #ffffff;
+
+  --card: #18243a;
+  --card-foreground: #ffffff;
+  --card-elevated: #1e2e49;
+
+  --popover: #142238;
+  --popover-foreground: #ffffff;
+
+  --primary: #246bfd;
+  --primary-hover: #3c7dff;
+  --primary-foreground: #ffffff;
+
+  --secondary: #101c32;
+  --secondary-foreground: #ffffff;
+
+  --muted: #142238;
+  --muted-foreground: #c6ced9;
+
+  --accent: #1d3257;
+  --accent-foreground: #ffffff;
+
+  /* Metallic & Bright Gold for dark backgrounds */
+  --gold: #d7ad63;
+  --gold-bright: #f4c76b;
+  --gold-soft: rgba(215, 173, 99, 0.14);
+  --gold-foreground: #f4c76b;
+
+  --silver: #c6ced9;
+  --border: rgba(198, 206, 217, 0.14);
+  --border-strong: rgba(215, 173, 99, 0.32);
+  --input: rgba(198, 206, 217, 0.2);
+  --ring: #246bfd;
+
+  /* Status tokens (Dark mode) */
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --success-foreground: #6ee7b7;
+
+  --warning: #f4c76b;
+  --warning-soft: rgba(244, 199, 107, 0.14);
+  --warning-foreground: #fde68a;
+
+  --error: #fb7185;
+  --error-soft: rgba(251, 113, 133, 0.14);
+  --error-foreground: #fda4af;
+
+  --info: #60a5fa;
+  --info-soft: rgba(96, 165, 250, 0.15);
+  --info-foreground: #93c5fd;
+
+  /* Division tokens (Dark mode — Phase 3 Spec) */
+  --division-tech: #22d3ee;
+  --division-tech-soft: rgba(34, 211, 238, 0.14);
+  --division-tech-text: #67e8f9;
+
+  --division-events: #d7ad63;
+  --division-events-soft: rgba(215, 173, 99, 0.16);
+  --division-events-text: #f4c76b;
+
+  --division-catering: #fb923c;
+  --division-catering-soft: rgba(251, 146, 60, 0.14);
+  --division-catering-text: #fdba74;
+
+  --division-realty: #34d399;
+  --division-realty-soft: rgba(52, 211, 153, 0.14);
+  --division-realty-text: #6ee7b7;
+
+  --division-fashion: #fb7185;
+  --division-fashion-soft: rgba(251, 113, 133, 0.14);
+  --division-fashion-text: #fda4af;
+
+  /* Subtle dark elevation */
+  --shadow-subtle: 0 1px 2px rgba(2, 8, 20, 0.45), 0 8px 24px rgba(2, 8, 20, 0.3);
+  --shadow-card: 0 14px 36px -14px rgba(2, 8, 20, 0.65);
+  --shadow-elevated: 0 24px 56px -18px rgba(2, 8, 20, 0.8);
+  --shadow-gold-glow: 0 0 0 1px rgba(215, 173, 99, 0.28), 0 16px 40px -16px rgba(215, 173, 99, 0.24);
+
+  /* Scrollbar tokens */
+  --scrollbar-track: #0a182d;
+  --scrollbar-thumb: #4b5d7a;
+}
+
+.light {
+  color-scheme: light;
+}

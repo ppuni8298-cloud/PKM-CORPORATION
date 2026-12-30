@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="48%" stop-color="#102448"/>
+      <stop offset="82%" stop-color="#16356A"/>
+      <stop offset="100%" stop-color="#071426"/>
+    </linearGradient>
+    <radialGradient id="horizonGlow" cx="50%" cy="62%" r="45%">
+      <stop offset="0%" stop-color="#246BFD" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#16356A" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#071426" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D7AD63" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#F4C76B" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#D7AD63" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D7AD63" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#horizonGlow)"/>
+  <!-- Subtle architectural grid -->
+  <g stroke="#C6CED9" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="700" x2="1600" y2="700"/>
+    <line x1="0" y1="740" x2="1600" y2="740"/>
+    <line x1="0" y1="790" x2="1600" y2="790"/>
+    <line x1="200" y1="700" x2="40" y2="900"/>
+    <line x1="450" y1="700" x2="350" y2="900"/>
+    <line x1="800" y1="700" x2="800" y2="900"/>
+    <line x1="1150" y1="700" x2="1250" y2="900"/>
+    <line x1="1400" y1="700" x2="1560" y2="900"/>
+  </g>
+  <!-- Left glass tower -->
+  <g opacity="0.72">
+    <polygon points="0,240 240,340 240,700 0,700" fill="#0B1930" stroke="#246BFD" stroke-opacity="0.35"/>
+    <line x1="60" y1="265" x2="60" y2="700" stroke="#F4C76B" stroke-opacity="0.22" stroke-width="2"/>
+    <line x1="120" y1="290" x2="120" y2="700" stroke="#C6CED9" stroke-opacity="0.16"/>
+    <line x1="180" y1="315" x2="180" y2="700" stroke="#C6CED9" stroke-opacity="0.16"/>
+  </g>
+  <!-- Right modern skyline (Bengaluru inspired silhouette) -->
+  <g fill="#0A172B" stroke="#D7AD63" stroke-opacity="0.28">
+    <rect x="1080" y="420" width="68" height="280"/>
+    <rect x="1162" y="290" width="84" height="410"/>
+    <polygon points="1260,700 1260,210 1338,180 1338,700"/>
+    <rect x="1352" y="340" width="76" height="360"/>
+    <rect x="1442" y="250" width="110" height="450"/>
+  </g>
+  <!-- Gold skyline accent lines -->
+  <g stroke="url(#goldArc)" stroke-width="2">
+    <path d="M80,695 C440,560 960,520 1520,665" fill="none"/>
+    <path d="M220,705 C620,610 1050,590 1560,690" fill="none" stroke-opacity="0.5"/>
+  </g>
+  <!-- Window light specks -->
+  <g fill="#F4C76B" opacity="0.45">
+    <rect x="1282" y="230" width="6" height="4"/>
+    <rect x="1302" y="255" width="6" height="4"/>
+    <rect x="1282" y="310" width="10" height="4"/>
+    <rect x="1182" y="330" width="8" height="3"/>
+    <rect x="1208" y="370" width="8" height="3"/>
+    <rect x="1470" y="295" width="12" height="4"/>
+    <rect x="1498" y="340" width="10" height="4"/>
+    <rect x="1372" y="385" width="8" height="3"/>
+  </g>
+  <rect y="700" width="1600" height="200" fill="#071426" opacity="0.72"/>
+</svg>

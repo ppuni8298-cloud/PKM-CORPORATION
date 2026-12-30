@@ -1,0 +1,32 @@
+/**
+ * PKM CORPORATIONS — Typography Scale & Font Variables
+ *
+ * Font families are injected on <html> via next/font/google in app/layout.tsx:
+ *   --font-display: Plus Jakarta Sans (architectural geometric headings)
+ *   --font-sans: Inter (clean, legible corporate body copy)
+ *   --font-mono: JetBrains Mono (design tokens, code identifiers)
+ */
+
+:root {
+  --font-display-stack: var(--font-display), "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body-stack: var(--font-sans), "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono-stack: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid responsive heading scale */
+  --text-hero: clamp(2.35rem, 4.6vw, 4rem);
+  --text-h1: clamp(2rem, 3.6vw, 3.1rem);
+  --text-h2: clamp(1.5rem, 2.5vw, 2.2rem);
+  --text-h3: clamp(1.2rem, 1.6vw, 1.5rem);
+  --text-h4: 1.125rem;
+  --text-body-lg: 1.0625rem;
+  --text-body: 0.9375rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Letter spacing */
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.08em;
+  --tracking-brand: 0.16em;
+  --tracking-eyebrow: 0.2em;
+}

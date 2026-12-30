@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="55%" stop-color="#142036"/>
+      <stop offset="100%" stop-color="#262E3D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#C6CED9" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#D7AD63" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#071426" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <!-- Subtle tailored weave / atelier geometry -->
+  <g stroke="#C6CED9" stroke-opacity="0.12" stroke-width="1">
+    <line x1="600" y1="0" x2="1200" y2="600"/>
+    <line x1="700" y1="0" x2="1200" y2="500"/>
+    <line x1="800" y1="0" x2="1200" y2="400"/>
+    <line x1="600" y1="675" x2="1200" y2="75"/>
+    <line x1="700" y1="675" x2="1200" y2="175"/>
+    <line x1="800" y1="675" x2="1200" y2="275"/>
+  </g>
+  <g stroke="#D7AD63" stroke-opacity="0.38" fill="none" stroke-width="2">
+    <polygon points="840,180 960,260 920,520 760,520 720,260"/>
+    <polyline points="800,206 840,340 880,206"/>
+  </g>
+</svg>

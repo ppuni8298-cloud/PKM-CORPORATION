@@ -1,0 +1,27 @@
+# PKM CORPORATIONS — Local Supabase CLI Configuration
+# No credentials or remote project IDs are committed here.
+project_id = "pkm-corporations"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[storage]
+enabled = true
+file_size_limit = "10MiB"
+
+[auth]
+enabled = true
+enable_signup = false

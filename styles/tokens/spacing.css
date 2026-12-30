@@ -1,0 +1,24 @@
+/**
+ * PKM CORPORATIONS — Layout, Radius & Motion Tokens
+ */
+
+:root {
+  --container-max: 1280px;
+  --container-narrow: 960px;
+  --section-py-sm: clamp(2.5rem, 4vw, 3.75rem);
+  --section-py-md: clamp(3.5rem, 6vw, 5.25rem);
+  --section-py-lg: clamp(4.5rem, 8vw, 7rem);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 9999px;
+
+  --header-height: 4.5rem;
+
+  --ease-corporate: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 420ms;
+}

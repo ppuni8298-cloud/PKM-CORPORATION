@@ -1,0 +1,210 @@
+@import "tailwindcss";
+@import "../styles/tokens/colors.css";
+@import "../styles/tokens/typography.css";
+@import "../styles/tokens/spacing.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-card-elevated: var(--card-elevated);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-gold: var(--gold);
+  --color-gold-bright: var(--gold-bright);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-foreground: var(--gold-foreground);
+
+  --color-silver: var(--silver);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-foreground: var(--success-foreground);
+
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-error: var(--error);
+  --color-error-soft: var(--error-soft);
+  --color-error-foreground: var(--error-foreground);
+
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-foreground: var(--info-foreground);
+
+  --color-navy-deep: var(--pkm-deep-navy);
+  --color-navy-midnight: var(--pkm-midnight-navy);
+  --color-slate-deep: var(--pkm-deep-slate);
+  --color-royal-blue: var(--pkm-royal-blue);
+
+  --color-division-tech: var(--division-tech);
+  --color-division-events: var(--division-events);
+  --color-division-catering: var(--division-catering);
+  --color-division-realty: var(--division-realty);
+  --color-division-fashion: var(--division-fashion);
+
+  --font-sans: var(--font-body-stack);
+  --font-display: var(--font-display-stack);
+  --font-mono: var(--font-mono-stack);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    accent-color: var(--primary);
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    overflow-x: clip;
+  }
+
+  section[id] {
+    scroll-margin-top: calc(var(--header-height) + 0.5rem);
+  }
+
+  /* Legacy scrollbar fallback for older WebKit/Blink engines */
+  @supports not (scrollbar-color: auto) {
+    html::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+    html::-webkit-scrollbar-track {
+      background: var(--scrollbar-track);
+    }
+    html::-webkit-scrollbar-thumb {
+      background: var(--scrollbar-thumb);
+      border-radius: 9999px;
+    }
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body-stack);
+    font-size: var(--text-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    transition:
+      background-color var(--duration-base) var(--ease-corporate),
+      color var(--duration-base) var(--ease-corporate);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display-stack);
+    letter-spacing: var(--tracking-tight);
+    line-height: 1.16;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--gold-soft);
+    color: var(--foreground);
+  }
+}
+
+/* Ensure royal-blue link/text utilities exceed WCAG AA 4.5:1 on dark navy/slate surfaces */
+.dark .text-primary {
+  color: #6ea8ff;
+}
+
+/* Subtle corporate architectural surface & metallic utilities */
+.pkm-gold-rule {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--gold) 22%,
+    var(--gold-bright) 50%,
+    var(--gold) 78%,
+    transparent 100%
+  );
+}
+
+.pkm-card-surface {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-subtle);
+  transition:
+    background-color var(--duration-base) var(--ease-corporate),
+    border-color var(--duration-base) var(--ease-corporate),
+    box-shadow var(--duration-base) var(--ease-corporate),
+    transform var(--duration-base) var(--ease-corporate);
+}
+
+.pkm-eyebrow {
+  font-family: var(--font-display-stack);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--gold-foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle shimmering pulse opted into only when reduced motion is not preferred */
+.pkm-skeleton-shimmer {
+  background-color: var(--muted);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pkm-skeleton-shimmer {
+    background-image: linear-gradient(
+      90deg,
+      var(--muted) 0%,
+      var(--accent) 50%,
+      var(--muted) 100%
+    );
+    background-size: 200% 100%;
+    animation: pkmShimmer 1.6s ease-in-out infinite;
+  }
+}
+
+@keyframes pkmShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
